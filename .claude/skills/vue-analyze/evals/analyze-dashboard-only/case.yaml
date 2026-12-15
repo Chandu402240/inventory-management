@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: analyze-dashboard-only
+expected_outcome: |
+  A report scoped to Dashboard.vue with file:line references, concrete split seams (template 295 lines, script 429 lines), performance findings confirmed by reading the code, and no edits.

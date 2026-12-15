@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: analyze-whole-client
+expected_outcome: |
+  A prioritized report citing file:line. Flags the many divergent formatDate copies and the duplicated helpers across modals and views as reuse findings, flags oversized Dashboard/Spending/Reports, and edits no files.
